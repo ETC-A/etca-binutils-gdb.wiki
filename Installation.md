@@ -34,4 +34,4 @@ $ etca-elf-objcopy -O binary program.lo program # note that -O here is a capital
 
 Add command-line options to `etca-elf-as` as necessary; see the `etca-elf-as --help`.
 
-If you want an ELF executable instead of a raw binary, simply omit the `etca-elf-objcopy` invocation. If you want something suitable for being pasted into a TC program component, you will require the assistance of a wrapper script; please see [etca-asm](www.github.com/ETC-A/etca-asm).
+If you want an ELF executable instead of a raw binary, simply omit the `etca-elf-objcopy` invocation. If you want something suitable for being pasted into a TC program component, you will require the assistance of a wrapper script; please see [etca-asm](https://github.com/ETC-A/etca-asm).
