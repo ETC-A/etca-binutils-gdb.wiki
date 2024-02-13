@@ -1,0 +1,1 @@
+- Fix `mov [imm], %r` syntax for small immediates. 
