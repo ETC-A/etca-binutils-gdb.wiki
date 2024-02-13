@@ -1,1 +1,2 @@
-- Fix `mov [imm], %r` syntax for small immediates. 
+- Fix `mov [imm], %r` syntax for small immediates.
+- Linker check for 12-bit call relocations
