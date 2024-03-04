@@ -1,3 +1,11 @@
+# Installation for Hackers
+
+You need to adjust the installation process a bit if you plan on being a maintainer rather than a "casual installer."
+
+1. use `./configure --target=etca-elf --enable-maintainer-mode
+2. You need to have `autoconf-2.69`, `aclocal-1.15`, and `xgettext` on your system. Those are old versions of `autoconf` and `aclocal` and probably have to be installed from source. You can find source tarballs from GNU's ftp repositories for each tool; for example there is a link [at gnu.org/software/automake]https://www.gnu.org/software/automake/#downloading) for `automake` (which includes `aclocal`).
+3. You need `texinfo`; a global install of the latest version should work.
+
 Main files of interest:
 
 # include/opcodes/etca.h
