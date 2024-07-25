@@ -21,6 +21,8 @@ $ make install
 
 You may run into issues that we didn't, as our systems were setup for this kind of development already. Please let us know in Discord if you're getting an error message that you don't understand. Most likely, you'll need to install a development or system package that is missing.
 
+Packages that have been reported as being required: `gcc gdb make libmpc-dev texinfo bison`
+
 By default, this will produce a suite of executables named `etca-elf-*`, for example `etca-elf-as` and `etca-elf-objdump`. `make install` will put them somewhere that should be on your path. I believe you can configure where with `--prefix` or `--install-prefix` on the configure script.
 
 Now, to assemble and link one or more files to a binary object suitable for use in a TC file loader, use the following sequence:
