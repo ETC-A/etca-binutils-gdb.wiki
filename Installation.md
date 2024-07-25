@@ -7,13 +7,13 @@ This is an unofficial branch of `binutils`, as such we'll have to build from sou
 First, clone the repository somewhere on your system:
 
 ```bash
-$ git clone https:github.com/ETC-A/etca-binutils-gdb.git
+$ git clone https://github.com/ETC-A/etca-binutils-gdb.git
 ```
 
 Navigate to the new clone, and simply configure and build!
 
 ```bash
-$ cd etca-binutils/gdb
+$ cd etca-binutils-gdb
 $ ./configure --target=etca-elf
 $ make
 $ make install
